@@ -1,0 +1,4 @@
+# Non servono direttamente, ma sono utili durante la distribuzione per non dover rifare ogni volta npm install e e copiare direttamente la dist
+node_modules/
+dist/
+.vite/
