@@ -16,8 +16,11 @@ const navigation = [
 const skills = [
   "Microsoft SQL Server",
   "Microsoft .NET",
+  "Visual Studio",
+  "Visual Studio Code",
   "React",
-  "Android",
+  "ORM",
+  "Mobile development"
 ];
 
 const socialLinks = [
@@ -79,7 +82,7 @@ function App() {
             <p className="hero-intro">
               Sono Giulio, programmatore software in EvEnt. Lavoro su progetti
               full stack, da Microsoft SQL Server e .NET fino alle interfacce
-              React, anche per grandi realtà industriali e siderurgiche.
+              React o Mobile, anche per grandi realtà industriali e siderurgiche.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#esperienza">
@@ -214,13 +217,19 @@ function App() {
                   attività anche in ambito Android. Collaboro su progetti per
                   grandi realtà industriali, soprattutto nel settore
                   siderurgico: conoscerne i processi aziendali è parte
-                  importante del lavoro.
+                  importante del lavoro. Ho inoltre sviluppato sistemi OCR
+                  documentale locali e basati su Azure OCR.
                 </p>
                 <div className="tag-list">
                   <span>Microsoft SQL Server</span>
                   <span>.NET</span>
+                  <span>Entity Framework ORM</span>
+                  <span>Github</span>
+                  <span>.Net MAUI</span>
                   <span>React</span>
-                  <span>Android</span>
+                  <span>React Native</span>
+                  <span>OCR documentale</span>
+                  <span>Azure OCR</span>
                 </div>
               </div>
             </article>
@@ -244,6 +253,37 @@ function App() {
                 </div>
               </div>
             </article>
+            <article className="timeline-item">
+              <div className="timeline-marker" />
+              <div className="timeline-date">2018 — ORZINUOVI</div>
+              <div className="timeline-card">
+                <div className="timeline-card-top">
+                  <div>
+                    <h3>Stage informatico</h3>
+                    <p className="company">Comune di Orzinuovi</p>
+                  </div>
+                </div>
+                <p className="role-description">
+                  Assistenza informatica di base.
+                </p>
+              </div>
+            </article>
+            <article className="timeline-item">
+              <div className="timeline-marker" />
+              <div className="timeline-date">2016 — ORZINUOVI</div>
+              <div className="timeline-card">
+                <div className="timeline-card-top">
+                  <div>
+                    <h3>Stage</h3>
+                    <p className="company">STAGEMAGGIOLI S.P.A.</p>
+                  </div>
+                </div>
+                <ul className="role-description role-description-list">
+                  <li>Assistenza clienti</li>
+                  <li>Affiancamento alla programmazione su sistemi Oracle</li>
+                </ul>
+              </div>
+            </article>
           </div>
         </section>
 
@@ -261,7 +301,9 @@ function App() {
               <p className="company">Università degli Studi di Milano</p>
               <p className="education-description">
                 Un percorso tra informatica, programmazione e tecnologie
-                musicali. Votazione finale: <strong>91/110</strong>.
+                musicali. Tesi: <strong>Realizzazione di un dataset di voci
+                per la generazione procedurale di dialoghi</strong>.
+                Votazione finale: <strong>91/110</strong>.
               </p>
               <div className="tag-list">
                 <span>Programmazione</span>
@@ -281,8 +323,13 @@ function App() {
             </div>
             <div className="education-main">
               <p className="education-date">DIPLOMA</p>
-              <h2>Liceo Scientifico — Scienze Applicate</h2>
-              <p className="company">I.I.S. Galileo Galilei, Crema</p>
+              <h2>
+                Diploma di Liceo Scientifico — Opzione Scienze Applicate
+              </h2>
+              <p className="company">
+                Liceo Scientifico Opzione Scienze Applicate "Galileo Galilei"
+                · Crema (CR)
+              </p>
             </div>
           </div>
         </section>

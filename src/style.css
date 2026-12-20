@@ -678,6 +678,10 @@ h1 span,
   line-height: 1.75;
 }
 
+.role-description-list {
+  padding-left: 18px;
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;
