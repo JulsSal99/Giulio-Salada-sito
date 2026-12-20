@@ -3,7 +3,7 @@ import instagramIcon from "../images/instagram.png";
 import linkedinIcon from "../images/linkedin.png";
 import profileImage from "../images/profile.jpg";
 import soundcloudIcon from "../images/soundcloud.png";
-import tiktokIcon from "../images/tiktok.png";
+// import tiktokIcon from "../images/tiktok.png";
 import youtubeIcon from "../images/youtube.png";
 
 const navigation = [
@@ -24,12 +24,12 @@ const skills = [
 ];
 
 const socialLinks = [
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/giulio-salada-4b7a46284/", icon: linkedinIcon },
+  { label: "YouTube", href: "https://www.youtube.com/channel/UCdmZcXTxqFVnbHLmxN-DUTQ", icon: youtubeIcon },
+  { label: "SoundCloud", href: "https://soundcloud.com/triolgm-lollo", icon: soundcloudIcon },
   { label: "Instagram", href: "https://www.instagram.com/juls_99_/", icon: instagramIcon },
   { label: "Facebook", href: "https://www.facebook.com/profile.php?id=100007041978603", icon: facebookIcon },
-  { label: "YouTube", href: "https://www.youtube.com/channel/UCdmZcXTxqFVnbHLmxN-DUTQ", icon: youtubeIcon },
-  { label: "TikTok", href: "https://www.tiktok.com/@parallasseoperativo", icon: tiktokIcon },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/giulio-salada-4b7a46284/", icon: linkedinIcon },
-  { label: "SoundCloud", href: "https://soundcloud.com/triolgm-lollo", icon: soundcloudIcon },
+  // { label: "TikTok", href: "https://www.tiktok.com/@parallasseoperativo", icon: tiktokIcon },
 ];
 
 function ArrowIcon() {
