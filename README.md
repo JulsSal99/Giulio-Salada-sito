@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-## Build e pubblicazione su GitHub Pages
+## Build
 
 Il progetto è configurato per il repository `JulsSal99/Giulio-Salada-sito`.
 Per creare la build:
@@ -20,10 +20,13 @@ Per creare la build:
 npm run build
 ```
 
-I file pubblicabili sono generati nella cartella `dist`. Per pubblicare direttamente sul branch `gh-pages`:
+## Pubblicazione su GitHub Pages
+Fai un nuovo Branch chiamato `gh-pages`. Qui ci andrà il pubblicato. I file pubblicabili sono generati nella cartella `dist`. 
 
+Se vuoi fare a mano, copia la `dist` sul branch `gh-pages` per pubblicare.
+
+In alternativa puoi eseguire:
 ```bash
 npm run deploy
 ```
-
-In alternativa, configura GitHub Pages per pubblicare la cartella `dist` prodotta dalla build.
+Che copierà la `dist` nel branch `gh-pages` in automatico.
